@@ -1,4 +1,12 @@
-package PACKAGE_NAME;
+public class Addition implements Calculator{
 
-public class Addition {
+    @Override
+    public double action(double one, double two) {
+        return resultAddition(one, two);
+    }
+
+    private double resultAddition(double one, double two){
+        double result = one + two;
+        return result;
+    }
 }
