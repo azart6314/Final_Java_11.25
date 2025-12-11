@@ -1,3 +1,5 @@
+package HomeWork.HW_8_Calculator;
+
 import java.util.Scanner;
 
 public class Menu {

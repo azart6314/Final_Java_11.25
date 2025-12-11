@@ -1,4 +1,6 @@
-public class Multiplication implements Calculator{
+package HomeWork.HW_8_Calculator;
+
+public class Multiplication implements Calculator {
 
 
     @Override

@@ -1,4 +1,6 @@
-public class Division implements Calculator{
+package HomeWork.HW_8_Calculator;
+
+public class Division implements Calculator {
 
     @Override
     public double action(double one, double two) {
