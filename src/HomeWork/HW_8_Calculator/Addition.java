@@ -1,4 +1,6 @@
-public class Addition implements Calculator{
+package HomeWork.HW_8_Calculator;
+
+public class Addition implements Calculator {
 
     @Override
     public double action(double one, double two) {
