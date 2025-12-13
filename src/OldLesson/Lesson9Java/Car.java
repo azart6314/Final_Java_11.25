@@ -1,3 +1,5 @@
+package OldLesson.Lesson9Java;
+
 import java.util.Random;
 
 public class Car {
