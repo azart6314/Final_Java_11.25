@@ -13,6 +13,10 @@ public class Menu {
     private double one;
     private double two;
 
+    HistoryMetods historyMetods = new HistoryMetods();
+
+
+
     Scanner scanner = new Scanner(System.in);
 
     public void Finish () {
@@ -22,9 +26,10 @@ public class Menu {
 
     private void choosingProgram() {
         while (true) {
-            System.out.println("Введите значение 1 или 2:");
+            System.out.println("Введите значение 1 ,2 или 3 :");
             System.out.println("1 - выход из программы");
             System.out.println("2 - начать работу с калькулятором");
+            System.out.println("3 - вывести историю калькулятора");
 
             int value = scanner.nextInt();
 
@@ -34,7 +39,11 @@ public class Menu {
                     return;
                 case 2:
                     double result = whichMethod();
+                    historyMetods.addResultToHistory(result);
                     System.out.println("Результат: " + result);
+                    break;
+                case 3:
+                    historyMetods.getFullHistory();
                     break;
 
                 default:
@@ -45,7 +54,7 @@ public class Menu {
 
 
 
-    private void symbol () {
+    private void symbol () throws InvalidCalculatorInputException {
 
 
         one = readDouble(firstValueText);
@@ -53,37 +62,54 @@ public class Menu {
 
         System.out.println(matOperation);
 
-        boolean valid = false;
+        // boolean valid = false; // убрал при добавлений исключения
 
-        while (!valid) {
+       // while (!valid) { // убрал при добавлений исключения
             char operation = scanner.next().charAt(0);
             {
                 switch (operation) {
                     case '+':
                         this.symbolOperation = "Addition";
-                        valid = true;
+                        //   valid = true; // убрал при добавлений исключения
                         break;
                     case '-':
                         this.symbolOperation = "Subtraction";
-                        valid = true;
+                      //  valid = true; // убрал при добавлений исключения
                         break;
                     case '*':
                         this.symbolOperation = "Multiplication";
-                        valid = true;
+                     //   valid = true; // убрал при добавлений исключения
                         break;
                     case '/':
                         this.symbolOperation = "Division";
-                        valid = true;
+                     //   valid = true; // убрал при добавлений исключения
                         break;
                     default:
-                        System.out.println("Введите верный мат символ");
+                        // ВОТ ЗДЕСЬ МЫ БРОСАЕМ ТВОЕ ИСКЛЮЧЕНИЕ
+                        throw new InvalidCalculatorInputException( /* "Введен неверный символ мат операции."*/);
                 }
             }
-        }
+       // } // убрали при добавлений исключения
     }
 
     private double whichMethod() {
-        symbol();
+        // symbol(); // убрал при добавлений исключения
+
+        // Оборачиваем вызов symbol() в цикл и блок try-catch
+        while (true) {
+            try {
+                symbol(); // ПЫТАЕМСЯ прочитать символ
+                break; // Если ошибок нет, выходим из цикла и идем дальше
+            } catch (InvalidCalculatorInputException e) {
+                // Если ошибка есть, блок catch ловит ее.
+                // Твои println() внутри исключения уже отработают здесь.
+                System.out.println("Попробуйте ввести операцию снова.");
+                scanner.nextLine(); // Очищаем буфер сканера, чтобы цикл работал корректно
+            }
+        }
+
+        // ... (остальной код метода whichMethod() остается без изменений)
+
         String method = this.symbolOperation;
 
         if (method.equals("Addition")) {
