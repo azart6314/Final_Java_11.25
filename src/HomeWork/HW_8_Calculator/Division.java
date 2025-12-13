@@ -8,7 +8,12 @@ public class Division implements Calculator {
     }
 
     private double resultDivision (double one, double two){
-        double result = one / two;
+        if (two != 0) {
+            double result = one / two;
         return result;
+            } else {
+            System.out.println("Не возможно делить на 0");
+        }
+        return one;
     }
 }

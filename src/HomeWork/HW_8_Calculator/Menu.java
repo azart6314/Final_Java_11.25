@@ -17,7 +17,7 @@ public class Menu {
 
 
 
-    Scanner scanner = new Scanner(System.in);
+    private Scanner scanner = new Scanner(System.in);
 
     public void Finish () {
         choosingProgram();
