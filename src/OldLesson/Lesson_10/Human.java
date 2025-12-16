@@ -1,3 +1,5 @@
+package OldLesson.Lesson_10;
+
 import java.util.Objects;
 
 public class Human {
