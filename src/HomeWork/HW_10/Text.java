@@ -1,3 +1,5 @@
+package HomeWork.HW_10;
+
 public class Text {
 
 
