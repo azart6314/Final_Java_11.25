@@ -1,3 +1,5 @@
+import HomeWork.HW_11.Student;
+
 public class Ground extends Transport{
     private int wheelCount;
     private double fuelConsumption;

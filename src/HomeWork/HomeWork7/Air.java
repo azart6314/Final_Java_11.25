@@ -1,3 +1,5 @@
+import HomeWork.HW_11.Student;
+
 public class Air extends Transport {
     private double wingspanMeters;
     private double minTakeoffRunwayLength;

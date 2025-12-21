@@ -1,3 +1,5 @@
+import HomeWork.HW_11.Student;
+
 public class MilitaryAviation extends Air {
     private boolean ejectionSystem;
     private int countRocketsOnBoard;

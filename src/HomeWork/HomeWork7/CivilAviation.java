@@ -1,3 +1,5 @@
+import HomeWork.HW_11.Student;
+
 public class CivilAviation extends Air {
     private int countOfPassenger;
     private boolean hasBusinessClass;
