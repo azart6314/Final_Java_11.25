@@ -1,3 +1,5 @@
+import HomeWork.HW_11.Student;
+
 public class PassengerCar extends Ground {
     private Student carBodyType;
     private int countOfPassenger;

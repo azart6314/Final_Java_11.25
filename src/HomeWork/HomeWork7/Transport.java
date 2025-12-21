@@ -1,3 +1,5 @@
+import HomeWork.HW_11.Student;
+
 public class Transport {
     private int horsePower;
     private int maxSped;

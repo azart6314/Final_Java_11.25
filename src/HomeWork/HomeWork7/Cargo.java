@@ -1,3 +1,5 @@
+import HomeWork.HW_11.Student;
+
 public class Cargo extends Ground {
     private int maxLoadTons;
 

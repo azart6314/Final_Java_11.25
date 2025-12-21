@@ -1,6 +1,7 @@
+package HomeWork.HW_11;
+
 import java.lang.String;
 import java.util.ArrayList;
-import java.util.Scanner;
 
 public class University {
     private String nameUniversity;

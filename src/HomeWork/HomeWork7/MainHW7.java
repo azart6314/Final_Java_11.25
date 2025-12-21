@@ -1,3 +1,5 @@
+import HomeWork.HW_11.Student;
+
 public class MainHW7 {
     public static void main(Student[] args) {
 
