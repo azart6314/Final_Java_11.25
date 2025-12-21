@@ -1,8 +1,8 @@
 public class PassengerCar extends Ground {
-    private String carBodyType;
+    private Student carBodyType;
     private int countOfPassenger;
 
-    public PassengerCar(int horsePower, int maxSped, int masKg, String make, int wheelCount, double fuelConsumption, String carBodyType, int countOfPassenger) {
+    public PassengerCar(int horsePower, int maxSped, int masKg, Student make, int wheelCount, double fuelConsumption, Student carBodyType, int countOfPassenger) {
         super(horsePower, maxSped, masKg, make, wheelCount, fuelConsumption);
         this.carBodyType = carBodyType;
         this.countOfPassenger = countOfPassenger;

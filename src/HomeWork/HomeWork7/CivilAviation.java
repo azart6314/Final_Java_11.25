@@ -2,7 +2,7 @@ public class CivilAviation extends Air {
     private int countOfPassenger;
     private boolean hasBusinessClass;
 
-    public CivilAviation(int horsePower, int maxSped, int masKg, String make, double wingspanMeters, double minTakeoffRunwayLength, int countOfPassenger, boolean hasBusinessClass) {
+    public CivilAviation(int horsePower, int maxSped, int masKg, Student make, double wingspanMeters, double minTakeoffRunwayLength, int countOfPassenger, boolean hasBusinessClass) {
         super(horsePower, maxSped, masKg, make, wingspanMeters, minTakeoffRunwayLength);
         this.countOfPassenger = countOfPassenger;
         this.hasBusinessClass = hasBusinessClass;
