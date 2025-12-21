@@ -1,7 +1,7 @@
 public class Cargo extends Ground {
     private int maxLoadTons;
 
-    public Cargo(int horsePower, int maxSped, int masKg, String make, int wheelCount, double fuelConsumption, int maxLoadTons) {
+    public Cargo(int horsePower, int maxSped, int masKg, Student make, int wheelCount, double fuelConsumption, int maxLoadTons) {
         super(horsePower, maxSped, masKg, make, wheelCount, fuelConsumption);
         this.maxLoadTons = maxLoadTons;
     }

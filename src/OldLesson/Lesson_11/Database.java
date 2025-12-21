@@ -1,3 +1,5 @@
+package OldLesson.Lesson_11;
+
 public class Database <T /*extends Human*/, R /*RDT*/> {  //<T>  // дженерик <T> его нельзя использовать с примитивами
 //    private String id;
 

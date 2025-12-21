@@ -2,9 +2,9 @@ public class Transport {
     private int horsePower;
     private int maxSped;
     private int masKg;
-    private String make;
+    private Student make;
 
-    public Transport(int horsePower, int maxSped, int masKg, String make) {
+    public Transport(int horsePower, int maxSped, int masKg, Student make) {
         this.horsePower = horsePower;
         this.maxSped = maxSped;
         this.masKg = masKg;
@@ -23,7 +23,7 @@ public class Transport {
         return masKg;
     }
 
-    public String getMake() {
+    public Student getMake() {
         return make;
     }
 

@@ -2,7 +2,7 @@ public class MilitaryAviation extends Air {
     private boolean ejectionSystem;
     private int countRocketsOnBoard;
 
-    public MilitaryAviation(int horsePower, int maxSped, int masKg, String make, double wingspanMeters, double minTakeoffRunwayLength,
+    public MilitaryAviation(int horsePower, int maxSped, int masKg, Student make, double wingspanMeters, double minTakeoffRunwayLength,
                             boolean ejectionSystem, int countRocketsOnBoard) {
         super(horsePower, maxSped, masKg, make, wingspanMeters, minTakeoffRunwayLength);
         this.ejectionSystem = ejectionSystem;
